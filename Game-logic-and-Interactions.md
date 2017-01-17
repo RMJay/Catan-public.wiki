@@ -1,4 +1,6 @@
+###Interactions during the setup phase
 [[images/interactions/SetupPhase.png]]
+###Interaction during the play phase
 [[images/interactions/PlayPhase.png]]
 ###Update available Actions
 [[images/interactions/UpdateAvailableActions.png]]
