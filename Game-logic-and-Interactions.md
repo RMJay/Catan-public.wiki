@@ -14,7 +14,7 @@
 [[images/interactions/BuildSettlement.png]]
 ###Build city interaction
 [[images/interactions/BuildCity.png]]
-###Buy development card interaction
+###Buy dev card interaction
 [[images/interactions/BuyDevelopmentCard.png]]
 ###Year of plenty dev card interaction
 [[images/interactions/YearOfPlentyDevCard.png]]
@@ -22,3 +22,5 @@
 [[images/interactions/MonopolyDevCard.png]]
 ###Road building dev card interaction
 [[images/interactions/RoadBuildingDevCard.png]]
+###Play knight interaction
+[[images/interactions/PlayKnight.png]]
