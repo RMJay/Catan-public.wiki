@@ -1,3 +1,4 @@
+NB. each blue box represents an interaction that is defined beneath)
 ###Setup phase logic
 [[images/interactions/SetupPhase.png]](https://github.com/RMJay/Catan-public/blob/master/interactions/SetupPhase.pdf)
 
