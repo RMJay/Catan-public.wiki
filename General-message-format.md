@@ -4,4 +4,4 @@ A typical interaction will go as follows: An active players client will send a "
 [[images/interactions/BuildCity.png]]
 
 In some situations the event message sent to the other players would differ from that sent to the active player. For instance upon a successful buy development card interaction the DevCardBoughtEvent sent to the active player would specify the actual development card received, but the DevCardBoughtEvent sent to the other players would not.
-[[images/interactions/BuyDevCard.png]]
+[[images/interactions/BuyDevelopmentCard.png]]
