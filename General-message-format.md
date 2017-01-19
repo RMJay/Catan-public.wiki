@@ -5,3 +5,6 @@ A typical interaction will go as follows: An active players client will send a "
 
 In some situations the event message sent to the other players would differ from that sent to the active player. For instance upon a successful buy development card interaction the DevCardBoughtEvent sent to the active player would specify the actual development card received, but the DevCardBoughtEvent sent to the other players would not.
 [[images/interactions/BuyDevelopmentCard.png]]
+
+If for whatever reason the host decides to deny a request from a client it will respond with a FailureEvent only to the client. The host may include an error message string in the FailureEvent for debugging purposes eg. "Settlement denied, you do not have any settlement pieces remaining".
+[[images/interactions/BuildSettlementFailed.png]]
