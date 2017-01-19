@@ -5,6 +5,7 @@ NB. each blue box represents an interaction that is defined beneath
 ###Play phase logic
 [[images/interactions/PlayPhase.png]](https://github.com/RMJay/Catan-public/blob/master/interactions/PlayPhase.pdf)
 
+
 [[images/interactions/UpdateAvailableActions.png]]
 [[images/interactions/DiceRoll.png]]
 [[images/interactions/Harvest.png]]
@@ -19,6 +20,6 @@ NB. each blue box represents an interaction that is defined beneath
 [[images/interactions/RobberMove.png]]
 [[images/interactions/Steal.png]]
 [[images/interactions/BankTrade.png]]
-[[images/interactions/HarbourTrade.png]]
 [[images/interactions/PlayerTrade.png]]
+[[images/interactions/EndTurn.png]]
 [[images/interactions/GameOver.png]]
