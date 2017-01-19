@@ -12,6 +12,7 @@ NB. each blue box represents an interaction that is defined beneath
 [[images/interactions/BuildRoad.png]]
 [[images/interactions/BuildSettlement.png]]
 [[images/interactions/BuildCity.png]]
+[[images/interactions/BuyDevelopmentCard.png]]
 [[images/interactions/YearOfPlentyDevCard.png]]
 [[images/interactions/MonopolyDevCard.png]]
 [[images/interactions/RoadBuildingDevCard.png]]
