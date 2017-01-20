@@ -8,3 +8,8 @@ In some situations the event message sent to the other players would differ from
 
 If for whatever reason the host decides to deny a request from a client it will respond with a FailureEvent only to the client. The host may include an error message string in the FailureEvent for debugging purposes eg. "Settlement denied, you do not have any settlement pieces remaining".
 [[images/interactions/BuildSettlementFailed.png]]
+
+The third type of message is an "Update". It remains to be seen to what extent updates will be incorporated into the inter-group protocol. I personally will be using many update messages in my implementation because our group has a Javascript front-end connected to a Java back-end, and I will be using protobuf to communicate between those. In order to have a simple front-end and to keep most of the logic in the back-end I will be calculating the available actions, valid places to build roads etc. in my back-end and passing them to my front-end as update messages.
+[[images/interactions/UpdateAvailableActions.png]]
+This will likely mean that the protobuf files I use for front-end back-end communication *within* my teams implementation will *extend* the inter-group agreed protobuf messsages.
+  
