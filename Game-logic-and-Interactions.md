@@ -1,4 +1,4 @@
-NB. each blue or red box represents an interaction that is defined beneath. Please refer to the Architecture wiki
+NB. each blue or red box represents an interaction that is defined beneath. Please refer to the Protocol Architecture wiki page and understand the standard vs. extended protobuf messages. The red boxes are represent standard protobuf interactions whereas the blue boxes represent extended protobuf interactions.
 ###Setup phase logic
 [[images/interactions/SetupPhase.png]](https://github.com/RMJay/Catan-public/blob/master/interactions/SetupPhase.pdf)
 
