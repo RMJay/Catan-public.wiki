@@ -1,4 +1,4 @@
-NB. each blue box represents an interaction that is defined beneath
+NB. each blue or red box represents an interaction that is defined beneath. Please refer to the Architecture wiki
 ###Setup phase logic
 [[images/interactions/SetupPhase.png]](https://github.com/RMJay/Catan-public/blob/master/interactions/SetupPhase.pdf)
 
