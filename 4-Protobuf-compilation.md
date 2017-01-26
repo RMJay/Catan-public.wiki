@@ -6,7 +6,7 @@ import javax.annotation.Generated
 group 'H'
 version '1.0-SNAPSHOT'
 
-apply plugin: 'idea'
+apply plugin: 'idea' //intelliJ specific plugin
 apply plugin: 'com.google.protobuf'
 apply plugin: 'java'
 
