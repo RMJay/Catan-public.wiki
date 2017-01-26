@@ -1,4 +1,6 @@
-```
+Here is an example gradle.build file which compiles .proto files from src/protobuf to Java and Javascript files.
+
+```gradle
 import javax.annotation.Generated
 
 group 'H'
