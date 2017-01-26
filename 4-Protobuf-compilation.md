@@ -1,4 +1,4 @@
-Here is an example gradle.build file which compiles .proto files from src/protobuf to Java and Javascript files.
+Here is an example gradle.build file which compiles .proto files withing a src/protobuf folder to Java and Javascript.
 
 ```gradle
 import javax.annotation.Generated
